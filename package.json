@@ -1,0 +1,16 @@
+{
+  "name": "aluko-emotion-detection-app-",
+  "version": "1.0.0",
+  "description": "Welcome to the Emotion Detection AI Web App!   This project allows users to upload an image or use their webcam to detect facial emotions using DeepFace and OpenCV, all wrapped in a clean Django interface.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
